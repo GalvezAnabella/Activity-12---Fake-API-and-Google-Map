@@ -1,0 +1,68 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: #e9ecef;
+}
+
+.profile-header {
+    background: pink;
+    color: black;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.info-card p {
+    margin: 5px 0;
+}
+
+.table-wrapper {
+    background: lightgreen;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px white;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 800px;
+}
+
+th {
+    background-color:yellow;
+    color: black;
+    padding: 12px;
+    border-bottom: 2px solid black;
+    text-align: left;
+}
+
+td {
+    padding: 12px;
+    border-bottom: 1px solid white;
+    font-size: 14px;
+}
+
+tr:hover {
+    background-color: lime;
+}
+
+.map-btn {
+    display: inline-block;
+    padding: 5px 10px;
+    background-color: blue;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.map-btn:hover {
+    background-color: darkblue;
+    color: yellow;
+}
